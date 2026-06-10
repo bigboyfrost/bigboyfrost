@@ -1,16 +1,31 @@
-## Hi there 👋
+# 🌐 Cameron Shaver
+`Systems Admin & Cybersecurity Student`
 
-<!--
-**bigboyfrost/bigboyfrost** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### ⚡ TL;DR
+I design, build, and break server infrastructure. From virtualization clusters to automated deployment pipelines, I'm focused on creating fast, secure, and resilient systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🏢 **Founder & CEO** at Command Server Hosting
+- 🛡️ **Specializing** in Cybersecurity & Linux Administration
+- 🎛️ **Environments:** Proxmox VE, Debian, and automated game hosting infrastructure
+
+---
+
+### 🧰 Tech Stack & Tools
+
+| Category | Technologies |
+| :--- | :--- |
+| **OS & Hypervisors** | `Proxmox VE` \| `Debian` \| `Ubuntu Server` |
+| **Web & Routing** | `Nginx` \| `Docker` \| `Reverse Proxies` |
+| **Automation & Deployment** | `Pterodactyl API` \| `WHMCS` \| `Bash Scripting` |
+| **Development** | `Python` \| `Git` \| `AI Tooling & Integration` |
+
+---
+
+### 🖥️ Hardware Spec
+> **Primary Infrastructure Node:** Powered by a 12-Core AMD Epyc processor for high-density virtualization and intense resource allocation.
+
+---
+
+📬 **Connect with me:** [https://realaimless.com]
