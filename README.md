@@ -6,7 +6,8 @@
 ### ⚡ TL;DR
 I design, build, and break server infrastructure. From virtualization clusters to automated deployment pipelines, I'm focused on creating fast, secure, and resilient systems.
 
-- 🏢 **Founder & CEO** at Command Server Hosting
+- 🏢 **Founder & CEO** at Aimless Creations
+- 🏢 **Co-Founder & CEO** at Command Server Hosting
 - 🛡️ **Specializing** in Cybersecurity & Linux Administration
 - 🎛️ **Environments:** Proxmox VE, Debian, and automated game hosting infrastructure
 
